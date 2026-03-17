@@ -1,0 +1,44 @@
+# Model outputs (large, regenerable)
+oft-dog-model/
+
+# Training data (large)
+my_data/
+
+# Generated images
+generated_images/
+report_images/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+*.tmp
+
+# Root-level regenerable outputs
+loss_curve.png
+loss_log.csv
+training_stats.json
